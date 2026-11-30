@@ -1618,5 +1618,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00106",
+    "pmid": "43111003",
+    "doi": "10.1016/j.psychres.2026.117629",
+    "title": "The effects of psychological resilience, social support, and life satisfaction on postpartum depression: A dominance analysis and chain mediation model.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111003/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
