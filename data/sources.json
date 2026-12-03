@@ -1698,5 +1698,37 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00111",
+    "pmid": "43123443",
+    "doi": "10.1007/s00737-026-01796-x",
+    "title": "Collective care, embodied knowledge, and cultural resilience: ethnographic insights into protective factors against postpartum depression among Afro-Caribbean women on Curaçao.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123443/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00112",
+    "pmid": "43122312",
+    "doi": "10.1080/02646838.2026.2766993",
+    "title": "Shared and specific symptom dimensions across the Edinburgh Postnatal Depression Scale and State Anxiety Inventory.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122312/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
