@@ -1730,5 +1730,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00113",
+    "pmid": "43134000",
+    "doi": "10.1111/ajo.70222",
+    "title": "Beyond Positive Endorsement of the Edinburgh Postnatal Depression Scale (EPDS) Item 10: Implications for Identifying and Responding to Perinatal Suicidality.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134000/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
