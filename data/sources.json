@@ -1746,5 +1746,53 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00114",
+    "pmid": "43143260",
+    "doi": "10.1016/j.bbi.2026.107302",
+    "title": "Psychosocial vulnerability and inflammatory blood-based biomarkers in postpartum depression.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143260/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00115",
+    "doi": "10.18231/j.ijogr.2025.001",
+    "title": "Pharmacotherapy of postpartum depression: An update",
+    "url": "https://doi.org/10.18231/j.ijogr.2025.001",
+    "year": 2025,
+    "openalex_id": "https://openalex.org/W4407601276",
+    "discovered_via": [
+      "openalex"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00116",
+    "doi": "10.64239/pi-vl8403",
+    "title": "Distinguishing Postpartum Blues from Postpartum Depression",
+    "url": "https://doi.org/10.64239/pi-vl8403",
+    "year": 2024,
+    "openalex_id": "https://openalex.org/W7141003587",
+    "discovered_via": [
+      "openalex"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
