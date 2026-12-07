@@ -1794,5 +1794,37 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00117",
+    "pmid": "43144822",
+    "doi": "10.1016/j.intimp.2026.117785",
+    "title": "Remimazolam alleviates postpartum depression by regulating NLRP3 signaling via TSPO to suppress neuroinflammatory responses.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43144822/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00118",
+    "doi": "10.1146/annurev-med-050423-095712",
+    "title": "Transformative Therapies for Depression: Postpartum Depression, Major Depressive Disorder, and Treatment-Resistant Depression",
+    "url": "https://doi.org/10.1146/annurev-med-050423-095712",
+    "year": 2024,
+    "openalex_id": "https://openalex.org/W4404236211",
+    "discovered_via": [
+      "openalex"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
