@@ -1826,5 +1826,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00119",
+    "pmid": "43147448",
+    "doi": "10.1007/s11064-026-04967-5",
+    "title": "The Oxytocin Receptor Gαq and β-Arrestins Biased Signaling Pathways Exert Opposite Effects on the NLRP3 Inflammasome of Astrocytes in Postpartum Depression.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147448/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
