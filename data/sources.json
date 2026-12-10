@@ -1858,5 +1858,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00121",
+    "pmid": "43161763",
+    "doi": "10.1186/s12884-026-09696-9",
+    "title": "Postpartum depression among women in South Korea during COVID-19 pandemic: a nationwide study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161763/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
