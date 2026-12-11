@@ -1874,5 +1874,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00122",
+    "pmid": "43168705",
+    "doi": "10.1093/ofid/ofag799",
+    "title": "Postpartum Depression Screening Contributes to Clinical Risk Stratification for Viral Nonsuppression Among Women Living With HIV in Mozambique and Tanzania.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168705/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
