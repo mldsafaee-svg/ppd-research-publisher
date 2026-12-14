@@ -1890,5 +1890,37 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00123",
+    "pmid": "43181241",
+    "doi": "10.1016/j.midw.2026.105080",
+    "title": "Artificial intelligence-based postpartum depression prediction: A systematic review and the T-PACE framework for clinically aligned modeling.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181241/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00124",
+    "pmid": "43181208",
+    "doi": "10.1016/j.jpsychires.2026.12.027",
+    "title": "Heterogeneous patterns of psychological birth trauma and their associations with postpartum depression: A latent profile analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181208/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
