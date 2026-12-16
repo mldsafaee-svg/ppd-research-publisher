@@ -1922,5 +1922,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00125",
+    "doi": "10.3389/fpubh.2025.1714668",
+    "title": "Risk factors for postpartum depression: an umbrella review",
+    "url": "https://doi.org/10.3389/fpubh.2025.1714668",
+    "year": 2026,
+    "openalex_id": "https://openalex.org/W7125410970",
+    "discovered_via": [
+      "openalex"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
