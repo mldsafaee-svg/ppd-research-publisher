@@ -1986,5 +1986,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00129",
+    "pmid": "43203066",
+    "doi": "10.1590/1806-9282.20261242",
+    "title": "Late postpartum depression in the pandemic era: prevalence, risk factors, and the impact of antenatal infection.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203066/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
