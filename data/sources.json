@@ -2002,5 +2002,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00130",
+    "pmid": "43210624",
+    "doi": "10.1097/md.0000000000051777",
+    "title": "Global research trends in postpartum depression: A bibliometric analysis from 2000 to 2025.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210624/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
