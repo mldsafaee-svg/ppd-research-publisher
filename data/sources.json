@@ -2130,5 +2130,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00138",
+    "pmid": "43230620",
+    "doi": "10.1177/17455057261515490",
+    "title": "Zuranolone for the treatment of postpartum depression: A plain language summary of the SKYLARK clinical study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230620/",
+    "year": 2026,
+    "discovered_via": [
+      "pubmed"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]
