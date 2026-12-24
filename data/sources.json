@@ -2162,5 +2162,21 @@
     "limitations_fa": "",
     "interpretation_fa": "",
     "source_access": "metadata_only"
+  },
+  {
+    "id": "PPD-00140",
+    "doi": "10.3390/bs15020173",
+    "title": "Psychiatric Risk Factors for Postpartum Depression: A Systematic Review",
+    "url": "https://doi.org/10.3390/bs15020173",
+    "year": 2025,
+    "openalex_id": "https://openalex.org/W4407258203",
+    "discovered_via": [
+      "openalex"
+    ],
+    "status": "discovered",
+    "summary_fa": "",
+    "limitations_fa": "",
+    "interpretation_fa": "",
+    "source_access": "metadata_only"
   }
 ]

@@ -2053,5 +2053,20 @@
     "evidence_level": "metadata_only",
     "publication_status": "not_approved",
     "note_fa": "فقط اطلاعات کتاب‌شناختی در دسترس است؛ متن کامل مطالعه نشده و هیچ یافته علمی از آن استخراج نشده است."
+  },
+  {
+    "id": "PPD-00140",
+    "title": "Psychiatric Risk Factors for Postpartum Depression: A Systematic Review",
+    "doi": "10.3390/bs15020173",
+    "pmid": null,
+    "openalex_id": "https://openalex.org/W4407258203",
+    "discovered_via": [
+      "openalex"
+    ],
+    "url": "https://doi.org/10.3390/bs15020173",
+    "year": 2025,
+    "evidence_level": "metadata_only",
+    "publication_status": "not_approved",
+    "note_fa": "فقط اطلاعات کتاب‌شناختی در دسترس است؛ متن کامل مطالعه نشده و هیچ یافته علمی از آن استخراج نشده است."
   }
 ]
